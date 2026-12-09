@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>60 公分廚房檯面塞爆？垂直層架與調味罐集中收納法｜雅寶生活智慧網</title>
+  <meta name="description" content="針對狹小廚房工作檯面容易被醬油瓶、油罐與砧板占滿的問題，透過高低差層架與高頻率動線配置，釋放備料操作區。">
+  <link rel="canonical" href="https://life.ahpal.com/guides/life-03.html">
+  <style>
+:root {
+  --bg: #0f1318;
+  --surface: #171d24;
+  --surface-2: #1f2730;
+  --border: #2c3744;
+  --text: #eef2f6;
+  --muted: #9aa7b8;
+  --accent: #38bdf8;
+  --accent-2: #f472b6;
+  --sage: #6ee7b7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 15% 10%, rgba(56,189,248,0.10), transparent 35%),
+              radial-gradient(circle at 85% 15%, rgba(244,114,182,0.09), transparent 35%),
+              var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+header.topbar {
+  border-bottom: 1px solid var(--border);
+  background: rgba(15,19,24,0.88);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.topbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+}
+.brand {
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+.brand span { color: var(--sage); }
+nav.navlinks { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.92rem; }
+nav.navlinks a { color: var(--muted); }
+nav.navlinks a:hover { color: var(--text); }
+.hero {
+  padding: 48px 0 32px;
+  border-bottom: 1px solid var(--border);
+}
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: rgba(56,189,248,0.14);
+  color: var(--accent);
+  border: 1px solid rgba(56,189,248,0.35);
+}
+.hero h1 { margin: 14px 0 10px; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.3; }
+.hero p { margin: 0; color: var(--muted); max-width: 720px; }
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.card-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sage);
+  background: rgba(110,231,183,0.12);
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.card h3 { margin: 4px 0 8px; font-size: 1.12rem; }
+.card p { margin: 0 0 14px; color: var(--muted); font-size: 0.94rem; }
+.meta { font-size: 0.84rem; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(56,189,248,0.22), rgba(244,114,182,0.20));
+  border: 1px solid rgba(56,189,248,0.45);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.section-title { margin: 36px 0 12px; font-size: 1.35rem; }
+.detail-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  margin: 20px 0;
+}
+table.mat-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+table.mat-table th, table.mat-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.94rem;
+}
+table.mat-table th { color: var(--sage); font-weight: 700; }
+ol.steps-list, ul.tips-list { padding-left: 22px; margin: 10px 0 0; }
+ol.steps-list li, ul.tips-list li { margin-bottom: 10px; }
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 28px 0;
+}
+footer {
+  margin-top: 52px;
+  padding: 26px 0 38px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+footer .flinks { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/">雅寶<span>生活智慧網</span></a>
+    <nav class="navlinks">
+      <a href="/#module-storage">收納整理</a>
+      <a href="/#module-cleaning">居家清潔</a>
+      <a href="/#module-gardening">盆栽綠化</a>
+      <a href="https://library.ahpal.com/" target="_blank" rel="noopener">雅寶圖書館</a>
+      <a href="https://tools.ahpal.com/" target="_blank" rel="noopener">雅寶工具箱</a>
+      <a href="https://www.ahpal.com/" target="_blank" rel="noopener">雅寶主站</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="badge">收納整理 · LIFE-03</span>
+    <h1>60 公分廚房檯面塞爆？垂直層架與調味罐集中收納法</h1>
+    <p>針對狹小廚房工作檯面容易被醬油瓶、油罐與砧板占滿的問題，透過高低差層架與高頻率動線配置，釋放備料操作區。</p>
+    <div class="meta" style="margin-top:12px;">
+      <span>預估耗時：20 分鐘</span>
+      <span>難度：進階實作</span>
+      <span>拍攝／實作場景：租屋小廚房檯面＋金屬層架與透明調味罐</span>
+    </div>
+  </section>
+
+  
+
+  <section class="detail-box">
+    <h2>工具與材料清單</h2>
+    <table class="mat-table">
+      <thead><tr><th>項目</th><th>建議數量／比例</th><th>實戰備註</th></tr></thead>
+      <tbody><tr><td>免釘膠／卡榫式置物層架</td><td>1～2 組</td><td>善用垂直高度拉出上下雙層空間</td></tr><tr><td>統一容量油醬瓶</td><td>3～4 罐</td><td>瓶身一致更好排整齊，也方便看剩餘量</td></tr><tr><td>瀝水砧板架</td><td>1 個</td><td>讓砧板直立通風，不占平放面積</td></tr></tbody>
+    </table>
+  </section>
+
+  <section class="detail-box">
+    <h2>四步驟實作流程</h2>
+    <ol class="steps-list"><li>先清空檯面上所有物品，把每天煮飯必用的油、鹽、醬油與常用鍋鏟留在手邊。</li><li>少用或備份的乾貨與瓶罐移往櫥櫃或高處收納，降低檯面視覺壓迫。</li><li>利用層架把常用調味罐排成一列，瓶口朝外方便單手拿取與蓋回。</li><li>保留至少一塊完整平面作為切菜與擺盤區，完成後測試轉身與拿取動線。</li></ol>
+  </section>
+
+  <section class="detail-box">
+    <h2>站長防雷秘訣</h2>
+    <ul class="tips-list"><li>靠近爐火的油罐要注意與熱源保持安全距離，避免塑膠瓶身受熱變形。</li><li>定期擦拭瓶底滴落的油漬，避免油圈黏死在檯面上。</li></ul>
+    <a class="btn" href="https://tools.ahpal.com" target="_blank" rel="noopener">前往雅寶工具箱計算空間尺寸 ↗</a>
+  </section>
+
+  <div class="pager">
+    <a class="btn" href="/guides/life-02.html">← 上一篇：抽屜永遠亂成一團？小物件與襪子內衣的格抽分區術</a>
+    <a class="btn" href="/">回生活智慧網首頁</a>
+    <a class="btn" href="/guides/life-31.html">下一篇：陳年抽油煙機與瓦斯爐重油污 10 分鐘溶解配方 →</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="https://life.ahpal.com/">生活智慧網首頁</a>
+      <a href="https://library.ahpal.com/">雅寶圖書館（食譜與專業教學）</a>
+      <a href="https://tools.ahpal.com/">雅寶實用工具箱</a>
+      <a href="https://www.ahpal.com/">雅寶社區主站</a>
+    </div>
+    <div>© 2026 雅寶生活智慧網 (life.ahpal.com) · 頂客工作室 AHPAL OFFICE</div>
+  </div>
+</footer>
+
+</body>
+</html>

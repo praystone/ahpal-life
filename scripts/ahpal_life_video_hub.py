@@ -36,12 +36,12 @@ STRICT_RULES = [
     ("life-01", ["衣櫃", "垂直分區"]),
     ("life-02", ["抽屜", "格抽分區", "襪子內衣"]),
     ("life-03", ["廚房檯面", "調味罐"]),
-    ("life-31", ["過碳酸鈉", "抽油煙機", "重油污", "12秒生活實戰"]),
-    ("life-32", ["浴室磁磚", "矽利康", "去黴", "12秒生活實戰"]),
-    ("life-33", ["紗窗", "窗溝", "12秒生活實戰"]),
-    ("life-61", ["多肉", "修根", "換盆", "12秒生活實戰"]),
-    ("life-62", ["香草", "摘心", "12秒生活實戰"]),
-    ("life-63", ["綠植", "黃葉", "掉葉", "12秒生活實戰"]),
+    ("life-31", ["過碳酸鈉", "抽油煙機", "重油污"]),
+    ("life-32", ["浴室磁磚", "矽利康", "去黴"]),
+    ("life-33", ["紗窗", "窗溝"]),
+    ("life-61", ["多肉", "修根", "換盆"]),
+    ("life-62", ["香草", "摘心"]),
+    ("life-63", ["綠植", "黃葉", "掉葉"]),
 ]
 
 
@@ -217,6 +217,19 @@ def run_probe_and_sync(dry_run: bool = False, channel_id: str = DEFAULT_CHANNEL_
     if not dry_run:
         backup_file(PROBE_MAP_PATH)
         atomic_write_text(PROBE_MAP_PATH, json.dumps(matched, ensure_ascii=False, indent=2) + "\n")
+        json_path = LIFE_ROOT / "data" / "life_wisdom.json"
+        if json_path.exists():
+            life_data = json.loads(json_path.read_text(encoding="utf-8"))
+            n_json = 0
+            for _item in life_data.get("items", []):
+                _vid = matched.get(_item.get("slug"), {}).get("video_id", "")
+                if _item.get("youtube_id") != _vid:
+                    _item["youtube_id"] = _vid
+                    n_json += 1
+            if n_json:
+                backup_file(json_path)
+                atomic_write_text(json_path, json.dumps(life_data, ensure_ascii=False, indent=2) + "\n")
+            print(f"[JSON] youtube_id 已寫回 life_wisdom.json，更新 {n_json} 篇")
 
     updated_html = 0
     for hf in sorted(LIFE_ROOT.rglob("life-*.html")):
@@ -250,6 +263,8 @@ def run_probe_and_sync(dry_run: bool = False, channel_id: str = DEFAULT_CHANNEL_
             )
 
         raw = hf.read_text(encoding="utf-8", errors="ignore")
+        if "12 秒重點短片示範" in raw:
+            continue
         if ANCHOR_START in raw and ANCHOR_END in raw:
             new_html = re.sub(
                 re.escape(ANCHOR_START) + r".*?" + re.escape(ANCHOR_END),

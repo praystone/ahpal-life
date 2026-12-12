@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>腦筋急轉彎總彙整｜生活智慧網（短影音與社群統一對標版）</title>
+<meta name="description" content="生活智慧網腦筋急轉彎專區：同資料夾、同 index 彙整諧音梗、冷笑話、邏輯推理與程式碼／AI 梗，對標短影音與社群統一規格與 SOP。">
+<style>
+  :root { --bg:#f8fafc; --card:#ffffff; --ink:#1f2937; --muted:#4b5563; --brand:#0f3d5e; --accent:#b45309; --border:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif; line-height:1.8; }
+  header { background:var(--brand); color:#fff; padding:14px 20px; }
+  header .inner { max-width:940px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+  header a { color:#f8fafc; text-decoration:none; font-weight:600; margin-right:14px; }
+  header a:hover { text-decoration:underline; }
+  main { max-width:940px; margin:24px auto 56px; padding:0 18px; }
+  .hero { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; margin-bottom:20px; }
+  .hero h1 { margin:0 0 8px; font-size:1.75rem; color:var(--brand); }
+  .hero p { margin:0; color:var(--muted); }
+  .filter-bar { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 4px; }
+  .filter-btn { border:1px solid var(--border); background:var(--card); color:var(--ink); padding:7px 14px; border-radius:999px; cursor:pointer; font-weight:600; font-size:0.92rem; }
+  .filter-btn.active { background:var(--brand); color:#fff; border-color:var(--brand); }
+  section.box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 24px; margin-bottom:20px; }
+  section.box h2 { margin:0 0 14px; font-size:1.3rem; color:var(--brand); border-left:4px solid var(--accent); padding-left:10px; }
+  table { width:100%; border-collapse:collapse; margin-top:10px; font-size:0.94rem; }
+  th, td { border:1px solid var(--border); padding:10px 12px; text-align:left; vertical-align:top; }
+  th { background:#f1f5f9; color:var(--brand); }
+  .q-item { padding:12px 0; border-bottom:1px dashed var(--border); }
+  .q-item:last-child { border-bottom:none; }
+  .q-id { display:inline-block; background:#e0f2fe; color:#0369a1; font-weight:700; font-size:0.82rem; padding:1px 8px; border-radius:6px; margin-right:6px; }
+  .q-title { font-weight:700; color:#111827; margin-bottom:4px; }
+  .ans { color:#0f766e; font-weight:600; margin-bottom:4px; }
+  .shorts-tip { font-size:0.88rem; color:var(--muted); background:#f8fafc; padding:6px 10px; border-radius:6px; }
+  .hidden-cat { display:none; }
+  footer { border-top:1px solid var(--border); padding:20px; text-align:center; color:var(--muted); font-size:0.9rem; background:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <strong>生活智慧網 · 腦筋急轉彎彙總</strong>
+    <nav>
+      <a href="/">返回首頁</a>
+      <a href="#sop">統一 SOP</a>
+      <a href="#summary">全分類彙總</a>
+      <a href="#all-list">全部題目</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>腦筋急轉彎總彙整（短影音與社群統一對標）</h1>
+    <p>單一資料夾、單一 <code>index.html</code> 集中管理，對標 YouTube 短影音與社群媒體統一規格、統一對標與統一工作流 SOP。</p>
+    <div class="filter-bar" role="group" aria-label="輕量分類篩選">
+      <button type="button" class="filter-btn active" data-cat="all">全部（15）</button>
+      <button type="button" class="filter-btn" data-cat="pun">諧音梗（4）</button>
+      <button type="button" class="filter-btn" data-cat="cold">冷笑話（4）</button>
+      <button type="button" class="filter-btn" data-cat="logic">邏輯推理（3）</button>
+      <button type="button" class="filter-btn" data-cat="code">程式碼／AI 梗（4）</button>
+    </div>
+  </div>
+
+  <section class="box" id="sop">
+    <h2>統一規格、對標與工作流 SOP</h2>
+    <table>
+      <thead>
+        <tr><th>維度</th><th>統一標準</th><th>執行重點</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>編號與分類</strong></td><td><code>BT-01</code>～<code>BT-15</code> + 四大輕量分類</td><td>網頁題目、短影音檔名、貼文與留言共用同一編號</td></tr>
+        <tr><td><strong>短影音規格</strong></td><td>15 秒內節奏（0–3s 鉤子、3–12s 解題／轉折、12–15s 導流）</td><td>標準繁體中文自然口白，字幕與重點同步</td></tr>
+        <tr><td><strong>社群對標</strong></td><td>YouTube Shorts × IG / Threads / TikTok</td><td>分批發布防重複、防頻率限制，導流回生活智慧網</td></tr>
+        <tr><td><strong>工作流 SOP</strong></td><td>定題編碼 → 腳本規格 → 防呆備份與驗收 → 同步 index → 分批發布留痕</td><td>先備份後覆蓋，發布進度與連結確實記錄</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="box" id="summary">
+    <h2>全分類彙總表</h2>
+    <table>
+      <thead>
+        <tr><th>分支分類</th><th>編號範圍</th><th>題數</th><th>代表題目</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>諧音梗</td><td><code>BT-01</code>～<code>BT-04</code></td><td>4</td><td>鍵康莓果、可樂（可錄）、檔案（當案）、註蔥</td></tr>
+        <tr><td>冷笑話</td><td><code>BT-05</code>～<code>BT-08</code></td><td>4</td><td>1 站直變高、冰友圈、漏墨水不寫字筆、鮭魚（歸魚）</td></tr>
+        <tr><td>邏輯推理</td><td><code>BT-09</code>～<code>BT-11</code></td><td>3</td><td>三門蘋果、紅黃藍糖果、真假雙胞胎問路</td></tr>
+        <tr><td>程式碼／AI 梗</td><td><code>BT-12</code>～<code>BT-15</code></td><td>4</td><td>AI 刪掉有用的扣、最誠實的 Bug、AI vs 人類寫扣、迴圈深呼吸</td></tr>
+        <tr><td><strong>合計</strong></td><td><code>BT-01</code>～<code>BT-15</code></td><td><strong>15</strong></td><td><strong>同目錄、同 index 集中彙總</strong></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="box cat-section" data-cat="pun" id="all-list">
+    <h2>一、諧音梗</h2>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-01</span> 哪一種水果最喜歡在鍵盤上打字，而且還特別討厭 Bug？</div>
+      <div class="ans">答案：「鍵」康的「莓」果（健康莓果）——一有 Bug 就會「當」機，打字就會「卡」住。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 問會打字又怕 Bug 的水果 → 3–12s 揭曉「鍵康莓果」與「當機、卡住」諧音 → 12–15s 導流看更多諧音梗。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-02</span> 哪一種飲料最常被當成伺服器備份？</div>
+      <div class="ans">答案：「可樂（可錄）」——隨時可錄、隨時備份，喝完還能「罐」裝留存。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 問哪種飲料能當備份 → 3–12s 接「可樂＝可錄」與「罐裝」梗 → 12–15s 導流生活智慧網總彙整。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-03</span> 什麼東西最容易讓人「當」場愣住，卻又跟「檔」案有關？</div>
+      <div class="ans">答案：「檔案（當案）」——存錯地方就變成找不到檔案的「當案」現場。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 模擬存檔找不到卻要交差的緊張感 → 3–12s 揭曉「檔案＝當案」 → 12–15s 提醒做備份並看完整彙整。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-04</span> 哪一種蔬菜最擅長寫「程式註解」？</div>
+      <div class="ans">答案：「蔥（註蔥）」——每一行都幫你註記清楚，改版不怕忘記原本在做什麼。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 問寫扣最怕什麼、哪種菜最會寫註解 → 3–12s 揭曉「蔥＝註蔥」 → 12–15s 導流看完整題庫。</div>
+    </div>
+  </section>
+
+  <section class="box cat-section" data-cat="cold">
+    <h2>二、冷笑話</h2>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-05</span> 0 對 8 說腰帶像壓扁的頭，旁邊的 1 說了什麼？</div>
+      <div class="ans">答案：「別吵了，我站直一點，看起來就比較高！」</div>
+      <div class="shorts-tip">短影音腳本：0–3s 畫出 0、8、1 數字對話情境 → 3–12s 念出 1 的冷轉折 → 12–15s 邀請留言接下一句冷笑話。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-06</span> 為什麼企鵝肚子餓的時候，喜歡去吃冰棒？</div>
+      <div class="ans">答案：因為牠怕吃熱的會融化自己的「冰」友圈。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 問企鵝為什麼愛吃冰棒 → 3–12s 揭曉「冰友圈」 → 12–15s 導流看冷笑話專區。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-07</span> 小明買了一支「不會寫字的筆」，為什麼還是不滿意？</div>
+      <div class="ans">答案：因為那支筆雖然不會寫字，但「墨水」一直在漏。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 拋出「買不會寫字的筆卻生氣」反差 → 3–12s 揭曉墨水狂漏 → 12–15s 導流看更多題目。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-08</span> 什麼魚最喜歡熬夜趕工？</div>
+      <div class="ans">答案：「鮭魚（歸魚）」——每天都要準時「歸」隊、準時交稿。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 問熬夜趕工的是哪種魚 → 3–12s 揭曉「鮭魚＝歸魚」 → 12–15s 導流生活智慧網。</div>
+    </div>
+  </section>
+
+  <section class="box cat-section" data-cat="logic">
+    <h2>三、邏輯推理</h2>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-09</span> 三扇門（空無一物、大蘋果、睡覺的貓），字條只有一張真：門1「蘋果不在門2」、門2「蘋果在門2」、門3「蘋果不在門1」。蘋果在哪？</div>
+      <div class="ans">答案：第一扇門（此時僅門3字條為真，符合「只有一張是真的」）。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 給出三扇門與「只有一句真話」規則 → 3–12s 快速排除矛盾並鎖定第一扇門 → 12–15s 導流挑戰更多推理題。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-10</span> 紅黃藍糖果各一顆，甲乙丙各拿一顆，只有一人說真話：甲「不是紅」、乙「不是藍」、丙「甲是藍」。誰拿紅色糖果？</div>
+      <div class="ans">答案：甲拿紅色糖果（乙拿黃、丙拿藍時，僅乙說真話，恰有一真）。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 列出三人說詞與「只有一人真話」 → 3–12s 推演得出甲拿紅糖果 → 12–15s 導流看完整解析。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-11</span> 真假雙胞胎兄弟，問是非題怎麼找正確的路？</div>
+      <div class="ans">答案：問「如果我問你弟弟哪條路通往目的地，他會指哪一條？」然後走反方向。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 問遇到一真一假雙胞胎怎麼一題問出路 → 3–12s 講解「問弟弟＋走反方向」 → 12–15s 導流看推理彙整。</div>
+    </div>
+  </section>
+
+  <section class="box cat-section" data-cat="code">
+    <h2>四、程式碼／AI 梗</h2>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-12</span> 為什麼工程師最怕聽到 AI 說「我懂你的意思了」？</div>
+      <div class="ans">答案：下一句通常是「所以我幫你把原本那段有用的扣也順便刪掉優化了」。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 模擬 AI 自信說「我懂了」 → 3–12s 揭曉順便刪扣的驚嚇 → 12–15s 提醒改檔前先備份並看彙整。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-13</span> 什麼叫做「最誠實的 Bug」？</div>
+      <div class="ans">答案：昨天還能跑，今天一行字都沒改卻突然報錯，還在 Log 裡寫「一切正常」。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 講「昨天好好的今天壞了」 → 3–12s 接 Log 寫一切正常 → 12–15s 導流看更多工程梗。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-14</span> AI 寫扣跟人類寫扣最大的差別是什麼？</div>
+      <div class="ans">答案：AI 寫錯會一本正經道歉並解釋得很合理；人類寫錯會先懷疑是快取、網路或昨天的自己。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 對比 AI 與人類寫扣出包反應 → 3–12s 揭曉雙方經典藉口 → 12–15s 導流生活智慧網。</div>
+    </div>
+    <div class="q-item">
+      <div class="q-title"><span class="q-id">BT-15</span> 為什麼寫迴圈前總是先深呼吸？</div>
+      <div class="ans">答案：少寫一個終止條件，就會在無限迴圈裡陪你到天荒地老。</div>
+      <div class="shorts-tip">短影音腳本：0–3s 拍出寫迴圈前深呼吸畫面 → 3–12s 講解少寫終止條件的後果 → 12–15s 導流看完整彙整。</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  生活智慧網 · 腦筋急轉彎單一資料夾彙總專區（短影音與社群統一對標）
+</footer>
+
+<script>
+  const btns = document.querySelectorAll('.filter-btn');
+  const secs = document.querySelectorAll('.cat-section');
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      secs.forEach(s => {
+        if (cat === 'all' || s.dataset.cat === cat) {
+          s.classList.remove('hidden-cat');
+        } else {
+          s.classList.add('hidden-cat');
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>

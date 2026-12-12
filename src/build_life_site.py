@@ -6,7 +6,7 @@ import tempfile
 from datetime import datetime
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\User\ahpal-life")
+ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "life_wisdom.json"
 GUIDES_DIR = ROOT / "guides"
 INDEX_PATH = ROOT / "index.html"
@@ -181,6 +181,17 @@ footer .flinks { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 10px;
 """
 
 
+HEAD_EXTRA = """
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8637791667872348" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXGG1VTGPB"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXGG1VTGPB');
+</script>
+"""
+
 def render_header(active: str = "") -> str:
     return f"""
 <header class="topbar">
@@ -190,6 +201,7 @@ def render_header(active: str = "") -> str:
       <a href="/#module-storage">收納整理</a>
       <a href="/#module-cleaning">居家清潔</a>
       <a href="/#module-gardening">盆栽綠化</a>
+      <a href="/#module-green-home">綠色生活家居</a>
       <a href="https://library.ahpal.com/" target="_blank" rel="noopener">雅寶圖書館</a>
       <a href="https://tools.ahpal.com/" target="_blank" rel="noopener">雅寶工具箱</a>
       <a href="https://www.ahpal.com/" target="_blank" rel="noopener">雅寶主站</a>
@@ -250,10 +262,10 @@ def build_index(book: dict) -> str:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{html.escape(book['site_title'])}｜收納整理・居家清潔・盆栽綠化</title>
+  <title>{html.escape(book['site_title'])}｜收納整理・居家清潔・盆栽綠化・綠色生活家居</title>
   <meta name="description" content="{html.escape(book['site_subtitle'])}">
   <link rel="canonical" href="https://life.ahpal.com/">
-  <style>{BASE_CSS}</style>
+  <style>{BASE_CSS}</style>{HEAD_EXTRA}
 </head>
 <body>
 {render_header("home")}
@@ -261,10 +273,10 @@ def build_index(book: dict) -> str:
   <section class="hero">
     <span class="badge">LIFE.AHPAL.COM · 12 秒短影音同步知識庫</span>
     <h1>{html.escape(book['site_title'])}</h1>
-    <p>{html.escape(book['site_subtitle'])}。用極簡工具、精準比例與可複製 SOP，把租屋空間、廚房浴室與陽台植栽一次理順。</p>
+    <p>{html.escape(book['site_subtitle'])}。用極簡工具、精準比例與可複製 SOP，把租屋空間、廚房浴室、陽台植栽與食材保存一次理順。</p>
   </section>
 
-  <h2 class="section-title">三大核心內容模組</h2>
+  <h2 class="section-title">四大核心內容模組</h2>
   <section class="grid-3">
     {''.join(mod_cards)}
   </section>
@@ -315,6 +327,17 @@ def build_detail(it: dict) -> str:
     if isinstance(it.get("next_item"), dict):
         next_html = f'<a class="btn" href="{html.escape(it["next_item"]["url"])}">下一篇：{html.escape(it["next_item"]["title"])} →</a>'
 
+
+    explain_block = ""
+    if it.get("explain_points"):
+        pts = "".join(f"<li>{html.escape(t)}</li>" for t in it["explain_points"])
+        explain_block = f"""
+  <section class="detail-box">
+    <h2>{html.escape(it.get("explain_title", "先搞懂原理"))}</h2>
+    <ul class="tips-list">{pts}</ul>
+  </section>
+"""
+
     cta = it.get("tool_cta") or {"label": "前往雅寶工具箱", "url": "https://tools.ahpal.com/"}
 
     return f"""<!DOCTYPE html>
@@ -325,7 +348,7 @@ def build_detail(it: dict) -> str:
   <title>{html.escape(it['title'])}｜雅寶生活智慧網</title>
   <meta name="description" content="{html.escape(it['summary'])}">
   <link rel="canonical" href="{html.escape(it['canonical_path'])}">
-  <style>{BASE_CSS}</style>
+  <style>{BASE_CSS}</style>{HEAD_EXTRA}
 </head>
 <body>
 {render_header("detail")}
@@ -342,6 +365,7 @@ def build_detail(it: dict) -> str:
   </section>
 
   {yt_block}
+{explain_block}
 
   <section class="detail-box">
     <h2>工具與材料清單</h2>
@@ -398,7 +422,7 @@ def main() -> int:
         atomic_write_utf8(out_html, build_detail(it))
 
     today = datetime.now().strftime("%Y-%m-%d")
-    urls = ["https://life.ahpal.com/"] + [it["canonical_path"] for it in items]
+    urls = ["https://life.ahpal.com/", "https://life.ahpal.com/brain-teasers/"] + [it["canonical_path"] for it in items]
     sm_entries = "\n".join(
         f"  <url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>" for u in urls
     )
